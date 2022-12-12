@@ -1,0 +1,5 @@
+#  custom properties
+
+De eerste custom properties die ik heb toegevoegd is kleur. Deze de ik op de verkeerde manier eerst, vervoerregio magenta noemde ik magenta en dark-magenta. Voor de andere kleuren van vervoerregio noemde ik ze de kleur dat ze zijn met een aangepaste property. Ook de ik wit voor wit en zwart voor zwart. Mijn eerste gedachten was dat het was om kleine aanpassingen te doen in plaats van zwart iets lichter zwart of wit naar iets donkerder wit. Dit werkt niet als ik wit iets lichter donkerder wit maak dan heet het grijs. Daarna heb ik ze primary & secondary genoemd en voor de andere kleuren van vervoerregio noemde ik ze vervoerregio-groen, vervoerregio-geel enz. Ook heb ik een verdeling gemaakt voor kleur en achtergrond kleur. Daarna heb ik een property gemaakt voor de gap element. Bij deze heb ik vanaf het begin ze een goede naam gegeven small, medium, larg -gap om te zorgen dat ik niet iets verder verkeerd doe. 
+
+![image](https://user-images.githubusercontent.com/112861160/207027096-321fd91c-73aa-429a-91ef-26915366c4e4.png)
